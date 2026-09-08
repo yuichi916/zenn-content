@@ -279,3 +279,4 @@ AIが下手になったのではなく、**検索する側が量産を評価し�
 *音声: VOICEVOX（ずんだもん・四国めたん） ／ BGM: Kevin MacLeod (incompetech.com) CC BY 4.0*
 
 （この記事は [note版](https://note.com/views_of_life/n/nfd536a6d9848) と同内容です）
+
