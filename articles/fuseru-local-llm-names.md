@@ -3,7 +3,7 @@ title: "LLMに伏せ字は書かせない ― 人名を挙げさせるだけで�
 emoji: "🫥"
 type: "tech"
 topics: ["llm", "ローカルllm", "llamacpp", "個人情報", "javascript"]
-published: false
+published: true
 ---
 
 ```text
